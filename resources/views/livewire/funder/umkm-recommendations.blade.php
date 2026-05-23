@@ -117,12 +117,23 @@
                     <div class="h-1 w-full bg-gradient-to-r from-primary to-secondary"></div>
 
                     {{-- Image Section --}}
-                    <div class="relative h-44 overflow-hidden">
+                    <div class="relative h-44 overflow-hidden bg-gradient-to-br from-primary/20 via-secondary/10 to-primary/5">
                         <img
                             src="{{ $umkm['image'] }}"
                             alt="{{ $umkm['name'] }}"
                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            loading="lazy"
                         >
+                        {{-- Fallback placeholder jika gambar gagal load --}}
+                        <div class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-primary/15 via-secondary/10 to-primary/5">
+                            <div class="flex flex-col items-center gap-2 text-primary/40">
+                                <svg class="w-14 h-14" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                                </svg>
+                                <span class="text-xs font-semibold">{{ $umkm['sector'] }}</span>
+                            </div>
+                        </div>
                         {{-- Gradient overlay --}}
                         <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
 

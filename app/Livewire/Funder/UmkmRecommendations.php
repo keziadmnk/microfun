@@ -82,7 +82,7 @@ class UmkmRecommendations extends Component
                 'owner'              => 'Rina Sari',
                 'matchScore'         => 82,
                 'insight'            => 'UMKM kuliner dengan track record 20+ tahun. Cocok untuk portfolio ekspor Anda karena produk berkualitas tinggi dengan demand pasar internasional yang besar.',
-                'image'              => 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&auto=format&fit=crop&q=60',
+                'image'              => 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&h=400&fit=crop&q=80',
             ],
             [
                 'id'                 => 2,
@@ -94,7 +94,7 @@ class UmkmRecommendations extends Component
                 'owner'              => 'Sari Wulandari',
                 'matchScore'         => 78,
                 'insight'            => 'Pengrajin songket dengan desain inovatif dan pasar ekspor ke Asia Tenggara. Margin keuntungan menarik dengan branding premium yang sudah terbentuk.',
-                'image'              => 'https://images.unsplash.com/photo-1508762590141-7e46071b0200?w=900&auto=format&fit=crop&q=60',
+                'image'              => 'https://images.unsplash.com/photo-1558171813-c30b1e5a2756?w=600&h=400&fit=crop&q=80',
             ],
             [
                 'id'                 => 3,
@@ -106,7 +106,7 @@ class UmkmRecommendations extends Component
                 'owner'              => 'Irfan Harahap',
                 'matchScore'         => 85,
                 'insight'            => 'Agritech yang menggunakan teknologi modern untuk produksi jamur organik. Sudah memiliki sertifikasi internasional dan kontrak dengan distributor nasional besar.',
-                'image'              => 'https://images.unsplash.com/photo-1557804506-669714d2e9d8?w=900&auto=format&fit=crop&q=60',
+                'image'              => 'https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600&h=400&fit=crop&q=80',
             ],
             [
                 'id'                 => 4,
@@ -118,7 +118,7 @@ class UmkmRecommendations extends Component
                 'owner'              => 'Ramli Ismail',
                 'matchScore'         => 80,
                 'insight'            => 'Produsen teh specialty dengan penghargaan internasional. Sedang ekspansi ke pasar Asia Tenggara & Eropa. Proyeksi ROI 40% dalam 2 tahun pertama.',
-                'image'              => 'https://images.unsplash.com/photo-1597318879219-eef1bc5cd08c?w=900&auto=format&fit=crop&q=60',
+                'image'              => 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&h=400&fit=crop&q=80',
             ],
             [
                 'id'                 => 5,
@@ -130,7 +130,7 @@ class UmkmRecommendations extends Component
                 'owner'              => 'Budi Santoso',
                 'matchScore'         => 76,
                 'insight'            => 'Pengrajin rotan dengan desain kontemporer yang diminati pasar global. Potensi pertumbuhan tinggi dengan dukungan branding dan distribusi yang tepat.',
-                'image'              => 'https://images.unsplash.com/photo-1533505273949-5d61351b8c45?w=900&auto=format&fit=crop&q=60',
+                'image'              => 'https://images.unsplash.com/photo-1595535873420-a599195b3f4a?w=600&h=400&fit=crop&q=80',
             ],
             [
                 'id'                 => 6,
@@ -142,7 +142,7 @@ class UmkmRecommendations extends Component
                 'owner'              => 'Yeni Kusuma',
                 'matchScore'         => 81,
                 'insight'            => 'UMKM snack tradisional dengan resep keluarga yang unik dan sudah tersedia di 50+ toko retail. Butuh dana untuk ekspansi produksi dan packaging premium.',
-                'image'              => 'https://images.unsplash.com/photo-1566618801313-e53d5b2db49c?w=900&auto=format&fit=crop&q=60',
+                'image'              => 'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=600&h=400&fit=crop&q=80',
             ],
         ];
     }

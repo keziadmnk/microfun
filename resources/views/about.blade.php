@@ -3,7 +3,7 @@
         <div class="container mx-auto px-4 max-w-7xl">
             <!-- Title -->
             <div class="text-center mb-16">
-                <h1 class="text-4xl md:text-5xl font-bold text-primary mb-4">Tentang RantauHub</h1>
+                <h1 class="text-4xl md:text-5xl font-bold text-primary mb-4">Tentang Microfun</h1>
             </div>
 
             <!-- Visi & Misi -->
@@ -22,7 +22,7 @@
                         <h3 class="text-2xl font-bold text-primary">Visi Kami</h3>
                     </div>
                     <p class="text-zinc-700 leading-relaxed">
-                        Mewujudkan ekosistem ekonomi kolaboratif antara perantau dan masyarakat Sumatera Barat untuk membangun kampung halaman yang mandiri, berdaya saing, dan berkelanjutan.
+                        Mewujudkan ekosistem ekonomi kolaboratif antara perantau dan masyarakat lokal untuk membangun kampung halaman yang mandiri, berdaya saing, dan berkelanjutan.
                     </p>
                 </div>
 
@@ -38,7 +38,7 @@
                         <h3 class="text-2xl font-bold text-primary">Misi Kami</h3>
                     </div>
                     <p class="text-zinc-700 leading-relaxed">
-                        Menghubungkan potensi perantau Minangkabau dengan UMKM lokal melalui platform investasi cerdas, mentorship berkualitas, dan kolaborasi berkelanjutan untuk pertumbuhan ekonomi bersama.
+                        Menghubungkan potensi perantau dengan UMKM lokal melalui platform investasi cerdas, mentorship berkualitas, dan kolaborasi berkelanjutan untuk pertumbuhan ekonomi bersama.
                     </p>
                 </div>
             </div>
